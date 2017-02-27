@@ -3,7 +3,7 @@ Empfangen der Pokemon Daten von Monocle
 
 ### User Befehle
 
-[] Benachrichtigung
+[ ] Benachrichtigung
  * Hinzufügen von Pokemon
  * Entfernen von Pokemon
  * Setzen individueller IV Werten ab welchen benachrichtigt werden soll
